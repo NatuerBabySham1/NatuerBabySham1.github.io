@@ -75,3 +75,18 @@
 
 <img width="964" height="753" alt="Screenshot 2026-11-14 at 9 15 35 PM" src="https://github.com/user-attachments/assets/fdf36b76-b8f2-441a-84e8-7dd8a7f3a5e9" />
 
+## USAID Funding Cuts
+#### This project is an interactive website that explores the impact of USAID funding cuts on African countries. It examines how changes in U.S. foreign aid have affected important areas such as healthcare, HIV/AIDS treatment, maternal healthcare, education, and food security. The website explains how the funding cuts were introduced, why they happened, and the challenges they have created for communities that depend on international assistance. Through research, statistics, images, and interactive elements, the project aims to educate visitors and encourage a better understanding of the social and humanitarian consequences of reducing foreign aid.
+
+#### To see application [click here](https://natuerbabysham1.github.io/USAIDFundingUpdates/#top))
+
+<img width="1438" height="790" alt="Screenshot 2026-12-13 at 7 20 57 PM" src="https://github.com/user-attachments/assets/d36ab828-8b53-4465-b4ae-9dba30b8e947" />
+
+### Technologies Used
+#### HTML: Used to structure the website, organize information, create navigation links, and display images and content.
+
+#### CSS: Used to style the website, including its pink color scheme, fonts, layouts, buttons, and overall appearance.
+
+#### JavaScript: Used to add interactive features and improve the visitor's experience.
+
+#### GitHub Pages: Used to host and publish the website online, making it accessible to visitors.
