@@ -1,1 +1,116 @@
 
+/* ===== GENERAL WEBSITE STYLING ===== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url("Background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #333333;
+}
+
+/* ===== HEADER ===== */
+
+header {
+    background-color: rgba(255, 141, 161, 0.9);
+    padding: 30px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 42px;
+    text-align: center;
+    color: #333333;
+}
+
+h2 {
+    color: #008080;
+}
+
+/* ===== NAVIGATION ===== */
+
+nav {
+    background-color: #008080;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #FF8DA1;
+    border-radius: 5px;
+}
+
+/* ===== MAIN CONTENT ===== */
+
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 12px;
+}
+
+section {
+    margin-bottom: 35px;
+    padding: 20px;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* ===== IMAGES ===== */
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* ===== BUTTONS ===== */
+
+button,
+.back-to-top {
+    background-color: #008080;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+button:hover,
+.back-to-top:hover {
+    background-color: #FF8DA1;
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+    background-color: #008080;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
